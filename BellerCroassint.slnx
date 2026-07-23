@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BellerCroassintApp/BellerCroassintApp.csproj" />
+  <Project Path="MisConsultas/MisConsultas.csproj" />
+</Solution>

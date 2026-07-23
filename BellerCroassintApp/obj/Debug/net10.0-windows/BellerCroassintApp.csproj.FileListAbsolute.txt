@@ -1,0 +1,181 @@
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.exe
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.deps.json
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.runtimeconfig.json
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.pdb
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.FrmLogin.resources
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.csproj.GenerateResource.cache
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.AssemblyInfoInputs.cache
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.AssemblyInfo.cs
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.csproj.CoreCompileInputs.cache
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\refint\BellerCroassintApp.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.pdb
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.genruntimeconfig.cache
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\ref\BellerCroassintApp.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.dll.config
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.csproj.AssemblyReference.cache
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.FrmHome.resources
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.FrmRegister.resources
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.FrmUsers.resources
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.Properties.Resources.resources
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCr.2E09D993.Up2Date
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\refint\BellerCroassintApp.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.pdb
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.exe
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.dll.config
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.deps.json
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.runtimeconfig.json
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.pdb
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.FrmHome.resources
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.FrmLogin.resources
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.FrmRegister.resources
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.FrmUsers.resources
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.Properties.Resources.resources
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.csproj.GenerateResource.cache
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.AssemblyInfoInputs.cache
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.AssemblyInfo.cs
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCr.2E09D993.Up2Date
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.genruntimeconfig.cache
+C:\Users\Usuario\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\ref\BellerCroassintApp.dll
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.FrmForgot.resources
+C:\Users\Aprendiz\source\repos\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.FrmReset.resources
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.csproj.AssemblyReference.cache
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\refint\BellerCroassintApp.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.pdb
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.exe
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.dll.config
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.deps.json
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.runtimeconfig.json
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\BellerCroassintApp.pdb
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\MisConsultas.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\bin\Debug\net10.0-windows\MisConsultas.pdb
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.FrmForgot.resources
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.FrmLogin.resources
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.FrmRegister.resources
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.FrmUsers.resources
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.Properties.Resources.resources
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.csproj.GenerateResource.cache
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.AssemblyInfoInputs.cache
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.AssemblyInfo.cs
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.csproj.CoreCompileInputs.cache
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCr.2E09D993.Up2Date
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\BellerCroassintApp.genruntimeconfig.cache
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\BellerCroassintApp\obj\Debug\net10.0-windows\ref\BellerCroassintApp.dll

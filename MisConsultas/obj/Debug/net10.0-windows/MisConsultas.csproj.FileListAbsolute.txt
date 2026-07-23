@@ -1,0 +1,17 @@
+C:\Users\Aprendiz\source\repos\BellerCroassint\MisConsultas\obj\Debug\net10.0-windows\MisConsultas.csproj.AssemblyReference.cache
+C:\Users\Aprendiz\source\repos\BellerCroassint\MisConsultas\obj\Debug\net10.0-windows\MisConsultas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aprendiz\source\repos\BellerCroassint\MisConsultas\obj\Debug\net10.0-windows\MisConsultas.AssemblyInfoInputs.cache
+C:\Users\Aprendiz\source\repos\BellerCroassint\MisConsultas\obj\Debug\net10.0-windows\MisConsultas.AssemblyInfo.cs
+C:\Users\Aprendiz\source\repos\BellerCroassint\MisConsultas\obj\Debug\net10.0-windows\MisConsultas.csproj.CoreCompileInputs.cache
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\MisConsultas\obj\Debug\net10.0-windows\MisConsultas.csproj.AssemblyReference.cache
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\MisConsultas\obj\Debug\net10.0-windows\MisConsultas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\MisConsultas\obj\Debug\net10.0-windows\MisConsultas.AssemblyInfoInputs.cache
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\MisConsultas\obj\Debug\net10.0-windows\MisConsultas.AssemblyInfo.cs
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\MisConsultas\obj\Debug\net10.0-windows\MisConsultas.csproj.CoreCompileInputs.cache
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\MisConsultas\bin\Debug\net10.0-windows\MisConsultas.deps.json
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\MisConsultas\bin\Debug\net10.0-windows\MisConsultas.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\MisConsultas\bin\Debug\net10.0-windows\MisConsultas.pdb
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\MisConsultas\obj\Debug\net10.0-windows\MisConsultas.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\MisConsultas\obj\Debug\net10.0-windows\refint\MisConsultas.dll
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\MisConsultas\obj\Debug\net10.0-windows\MisConsultas.pdb
+C:\Users\Aprendiz\Downloads\PHOTOSHOP\PHOTOSHOP\ACTIVIDAD 1 PHOTOSHOP\Andresito\BellerCroassint\BellerCroassint\MisConsultas\obj\Debug\net10.0-windows\ref\MisConsultas.dll
