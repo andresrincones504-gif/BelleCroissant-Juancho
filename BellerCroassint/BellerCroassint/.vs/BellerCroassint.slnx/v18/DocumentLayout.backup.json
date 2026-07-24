@@ -1,0 +1,405 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\bellercroassintapp\\frmusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|solutionrelative:bellercroassintapp\\frmusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\bellercroassintapp\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|solutionrelative:bellercroassintapp\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\misconsultas\\data acess object\\securitydao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|solutionrelative:misconsultas\\data acess object\\securitydao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\misconsultas\\data acess object\\usersdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|solutionrelative:misconsultas\\data acess object\\usersdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\misconsultas\\data acess object\\securityquestionsdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|solutionrelative:misconsultas\\data acess object\\securityquestionsdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\misconsultas\\data acess object\\addressdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|solutionrelative:misconsultas\\data acess object\\addressdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\misconsultas\\data acess object\\orderstatusdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|solutionrelative:misconsultas\\data acess object\\orderstatusdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\misconsultas\\data acess object\\ordersdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|solutionrelative:misconsultas\\data acess object\\ordersdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\misconsultas\\deliverymethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|solutionrelative:misconsultas\\deliverymethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\misconsultas\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|solutionrelative:misconsultas\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\misconsultas\\security.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|solutionrelative:misconsultas\\security.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\misconsultas\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|solutionrelative:misconsultas\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\bellercroassintapp\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|solutionrelative:bellercroassintapp\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\bellercroassintapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|solutionrelative:bellercroassintapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\misconsultas\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|solutionrelative:misconsultas\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\bellercroassintapp\\frmregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|solutionrelative:bellercroassintapp\\frmregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\bellercroassintapp\\frmregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|solutionrelative:bellercroassintapp\\frmregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\bellercroassintapp\\frmforgot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|solutionrelative:bellercroassintapp\\frmforgot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\bellercroassintapp\\frmusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|solutionrelative:bellercroassintapp\\frmusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\bellercroassintapp\\frmforgot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5ACCCE91-8B79-C30E-3733-D9DC8796CB25}|BellerCroassintApp\\BellerCroassintApp.csproj|solutionrelative:bellercroassintapp\\frmforgot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\misconsultas\\data acess object\\deliverymethodsdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|solutionrelative:misconsultas\\data acess object\\deliverymethodsdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|c:\\users\\aprendiz\\downloads\\bellercroassint\\bellercroassint\\misconsultas\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4EFC508C-3F7B-50DE-1C54-768559E38A1B}|MisConsultas\\MisConsultas.csproj|solutionrelative:misconsultas\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "BellerCroassintApp\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "BellerCroassintApp\\FrmLogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T18:19:07.252Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrmRegister.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmRegister.cs",
+              "RelativeDocumentMoniker": "BellerCroassintApp\\FrmRegister.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmRegister.cs [Dise\u00F1o]",
+              "RelativeToolTip": "BellerCroassintApp\\FrmRegister.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T19:35:55.23Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmUsers.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmUsers.cs",
+              "RelativeDocumentMoniker": "BellerCroassintApp\\FrmUsers.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmUsers.cs [Dise\u00F1o]",
+              "RelativeToolTip": "BellerCroassintApp\\FrmUsers.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T18:24:14.72Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FrmForgot.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmForgot.cs",
+              "RelativeDocumentMoniker": "BellerCroassintApp\\FrmForgot.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmForgot.cs [Design]",
+              "RelativeToolTip": "BellerCroassintApp\\FrmForgot.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T18:23:56.225Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "BellerCroassintApp\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmLogin.cs",
+              "RelativeToolTip": "BellerCroassintApp\\FrmLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T16:55:36.877Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmForgot.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmForgot.cs",
+              "RelativeDocumentMoniker": "BellerCroassintApp\\FrmForgot.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmForgot.cs",
+              "RelativeToolTip": "BellerCroassintApp\\FrmForgot.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAwwDAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T14:47:01.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SecurityQuestionsDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Data Acess Object\\SecurityQuestionsDAO.cs",
+              "RelativeDocumentMoniker": "MisConsultas\\Data Acess Object\\SecurityQuestionsDAO.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Data Acess Object\\SecurityQuestionsDAO.cs",
+              "RelativeToolTip": "MisConsultas\\Data Acess Object\\SecurityQuestionsDAO.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T08:30:25.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Security.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Security.cs",
+              "RelativeDocumentMoniker": "MisConsultas\\Security.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Security.cs",
+              "RelativeToolTip": "MisConsultas\\Security.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T05:36:32.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SecurityDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Data Acess Object\\SecurityDAO.cs",
+              "RelativeDocumentMoniker": "MisConsultas\\Data Acess Object\\SecurityDAO.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Data Acess Object\\SecurityDAO.cs",
+              "RelativeToolTip": "MisConsultas\\Data Acess Object\\SecurityDAO.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAcwHYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T08:30:57.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Data Acess Object\\UsersDAO.cs",
+              "RelativeDocumentMoniker": "MisConsultas\\Data Acess Object\\UsersDAO.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Data Acess Object\\UsersDAO.cs",
+              "RelativeToolTip": "MisConsultas\\Data Acess Object\\UsersDAO.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAwwMcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T17:03:55.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\App.config",
+              "RelativeDocumentMoniker": "BellerCroassintApp\\App.config",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\App.config",
+              "RelativeToolTip": "BellerCroassintApp\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-07-09T17:08:50.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FrmRegister.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmRegister.cs",
+              "RelativeDocumentMoniker": "BellerCroassintApp\\FrmRegister.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmRegister.cs",
+              "RelativeToolTip": "BellerCroassintApp\\FrmRegister.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T06:27:06.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Users.cs",
+              "RelativeDocumentMoniker": "MisConsultas\\Users.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Users.cs",
+              "RelativeToolTip": "MisConsultas\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T17:02:57.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrdersDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Data Acess Object\\OrdersDAO.cs",
+              "RelativeDocumentMoniker": "MisConsultas\\Data Acess Object\\OrdersDAO.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Data Acess Object\\OrdersDAO.cs",
+              "RelativeToolTip": "MisConsultas\\Data Acess Object\\OrdersDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T08:37:09.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderStatusDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Data Acess Object\\OrderStatusDAO.cs",
+              "RelativeDocumentMoniker": "MisConsultas\\Data Acess Object\\OrderStatusDAO.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Data Acess Object\\OrderStatusDAO.cs",
+              "RelativeToolTip": "MisConsultas\\Data Acess Object\\OrderStatusDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T08:36:29.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddressDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Data Acess Object\\AddressDAO.cs",
+              "RelativeDocumentMoniker": "MisConsultas\\Data Acess Object\\AddressDAO.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Data Acess Object\\AddressDAO.cs",
+              "RelativeToolTip": "MisConsultas\\Data Acess Object\\AddressDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T08:31:21.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DeliveryMethodsDAO.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Data Acess Object\\DeliveryMethodsDAO.cs",
+              "RelativeDocumentMoniker": "MisConsultas\\Data Acess Object\\DeliveryMethodsDAO.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Data Acess Object\\DeliveryMethodsDAO.cs",
+              "RelativeToolTip": "MisConsultas\\Data Acess Object\\DeliveryMethodsDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T08:29:31.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DeliveryMethods.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\DeliveryMethods.cs",
+              "RelativeDocumentMoniker": "MisConsultas\\DeliveryMethods.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\DeliveryMethods.cs",
+              "RelativeToolTip": "MisConsultas\\DeliveryMethods.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T08:21:24.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "MisConsultas\\OrderStatus.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\OrderStatus.cs",
+              "RelativeToolTip": "MisConsultas\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T05:37:55.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Address.cs",
+              "RelativeDocumentMoniker": "MisConsultas\\Address.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Address.cs",
+              "RelativeToolTip": "MisConsultas\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T05:37:09.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Conexion.cs",
+              "RelativeDocumentMoniker": "MisConsultas\\Conexion.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\MisConsultas\\Conexion.cs",
+              "RelativeToolTip": "MisConsultas\\Conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T17:07:20.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FrmUsers.cs",
+              "DocumentMoniker": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmUsers.cs",
+              "RelativeDocumentMoniker": "BellerCroassintApp\\FrmUsers.cs",
+              "ToolTip": "C:\\Users\\Aprendiz\\Downloads\\BellerCroassint\\BellerCroassint\\BellerCroassintApp\\FrmUsers.cs",
+              "RelativeToolTip": "BellerCroassintApp\\FrmUsers.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwCoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T13:24:02.205Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
